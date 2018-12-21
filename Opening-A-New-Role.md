@@ -1,6 +1,7 @@
 **Quick Overview:** 
 
-**Step 1:** Complete a New Headcount Form.
+**Step 1:** Complete a [New Headcount Form](https://docs.google.com/forms/d/1NuGaeVhQPSofiKSJmpD2nwl7ie9L-O4ViwooXem-HdE/edit).
+
 **Step 2:** Email your respective Service Owner about this opening and include your form in the body of the email.
 
 - Specify if this role will be for an Individual Contributor, Tech Lead, or Management position (with the number of any direct reports).
