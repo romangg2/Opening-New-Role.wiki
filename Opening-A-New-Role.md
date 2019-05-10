@@ -48,41 +48,41 @@
 
 ----------
 
-STEP 1: Decide to open a job
+**STEP 1:** Decide to open a job
 
-Step 2: Email your respective Service Owner about opening a role for your team. In the body of the email, specify if this role will be for a Individual Contributor, Tech Lead, or Management, Level (with the number of any direct reports), Office Location, Priority, and Opening Reason:: New Headcount (In-Plan), New Headcount (Incremental), or Back-Fill with employee name. Every role will require its own information to be written out. Make sure to CC your, Finance (@Brendan McFarland), and Head of Talent (@Ouliana Trofimenko) in the email.  
+**Step 2:** Email your respective Service Owner about opening a role for your team. In the body of the email, specify if this role will be for an Individual Contributor, Tech Lead, or Management, Level (with the number of any direct reports), Office Location, Priority, and Opening Reason:: New Headcount (In-Plan), New Headcount (Incremental), or Back-Fill with employee name. Every role will require its own information to be written out. Make sure to CC your, Finance (@Brendan McFarland), and Head of Talent (@Ouliana Trofimenko) in the email.  
 
 ![](https://paper-attachments.dropbox.com/s_621C6EBF756CBE3A06BFE483981EC7F6B0825EAC21DD0EB0309EF96BF78B4048_1557513856223_Screen+Shot+2019-05-10+at+11.32.04+AM+copy.png)
 
 
-STEP 3: Service Owner will then respond to the email (reply all) and either approve or deny your request. If approved, they will provide a Req ID for each role and verify the Level and Priority or correct them. 
+**STEP 3:** Service Owner will then respond to the email (reply all) and either approve or deny your request. If approved, they will provide a Req ID for each role and verify the Level and Priority or correct them. 
 
 ![](https://paper-attachments.dropbox.com/s_621C6EBF756CBE3A06BFE483981EC7F6B0825EAC21DD0EB0309EF96BF78B4048_1557514562197_Screen+Shot+2019-05-10+at+11.50.00+AM+copy+2.png)
 
 
-STEP 4:  Once Service Owner approves, Hiring Manger will need to complete Job Description (JD) and set up a meeting with recruiting to do a Hiring Intake. We recommend looking over Hiring Process Overview & +Core Competency Questions  to help for the intake.
+**STEP 4:**  Once Service Owner approves, the Hiring Manager will need to complete Job Description (JD) and set up a meeting with recruiting to do a Hiring Intake. We recommend looking over Hiring Process Overview & +Core Competency Questions to help for the intake.
 
 ![](https://paper-attachments.dropbox.com/s_621C6EBF756CBE3A06BFE483981EC7F6B0825EAC21DD0EB0309EF96BF78B4048_1557514673294_Screen+Shot+2019-05-10+at+11.57.23+AM.png)
 
 
-STEP 5:  Recruiter will verify with Finance & Head of Talent that we can open the role(s). Once we have the approval, recruiting will open the role on Greenhouse.
+**STEP 5:**  Recruiter will verify with Finance & Head of Talent that we can open the role(s). Once we have the approval, recruiting will open the role on Greenhouse.
 
 ![](https://paper-attachments.dropbox.com/s_621C6EBF756CBE3A06BFE483981EC7F6B0825EAC21DD0EB0309EF96BF78B4048_1557514847048_Screen+Shot+2019-05-10+at+11.58.29+AM.png)
 
 
-STEP 6:  Once the role is open, interviewing will begin. P0-P2 will get recruiter support. P3 roles will need HMs to run the process. HMs running a P3 role must complete Greenhouse training and follow the P3 Process. 
+**STEP 6:**  Once the role is open, interviewing will begin. P0-P2 will get recruiter support. P3 roles will need HMs to run the process. HMs running a P3 role must complete Greenhouse training and follow the [P3 Process](https://paper.dropbox.com/doc/P3-Process--Ac3JMy~hk_Vi7g5B7~s3GpH0Ag-7ED2mMDENAqTDCFbWFT4r). 
 
-- Useful link to get familiar with Greenhouse and GH Best Practices.
+- Useful link to get familiar with [Greenhouse](https://paper.dropbox.com/doc/Greenhouse-How-To-Guide--Acb4LKi6L5GQ~9frFzeUPbZBAg-Dp8WZmycZ0Ls4S3CRDXTE) and [GH Best Practices](https://paper.dropbox.com/doc/GH-Best-Practices--AccCVMVioS2NDK2mC0gm3czfAg-UmA0ZaffQzPsxSSPFCn6d).
 ![](https://paper-attachments.dropbox.com/s_621C6EBF756CBE3A06BFE483981EC7F6B0825EAC21DD0EB0309EF96BF78B4048_1557515187808_Screen+Shot+2019-05-10+at+12.02.35+PM.png)
 
 
-Step 7: Onsite Interviews. There will be a kickoff meeting with all the interviewers, recruiter, and HM to go over the focus areas as discussed in the Hiring Intake before the first onsite takes place. After the each onsite, the team will debrief within 24- 48hrs to provide feedback based on the focus area and decide if you want to hire. 
+**Step 7:** Onsite Interviews. There will be a kickoff meeting with all the interviewers, recruiter, and HM to go over the focus areas as discussed in the [Hiring Intake](https://paper.dropbox.com/doc/Example-Hiring-Manager-Intake-Meeting--AcwUY4OWl7wz52BN6KfDfjxJAg-rgkt7JyX993HdOE8DOqLJ) before the first onsite takes place. After each onsite, the team will debrief within 24- 48hrs to provide feedback based on the focus area and decide if you want to hire. 
 
 ![](https://paper-attachments.dropbox.com/s_621C6EBF756CBE3A06BFE483981EC7F6B0825EAC21DD0EB0309EF96BF78B4048_1557515359122_Screen+Shot+2019-05-10+at+12.08.58+PM.png)
 
     
 
-Step 8: Role is filled and Closed Out
+**Step 8:** Role is filled and Closed Out
 
 ![](https://paper-attachments.dropbox.com/s_621C6EBF756CBE3A06BFE483981EC7F6B0825EAC21DD0EB0309EF96BF78B4048_1557515393311_Screen+Shot+2019-05-10+at+12.09.41+PM.png)
 
