@@ -34,7 +34,7 @@
 
 *   We recommend looking over [GH Best Practices](https://paper.dropbox.com/doc/GH-Best-Practices--AccCVMVioS2NDK2mC0gm3czfAg-UmA0ZaffQzPsxSSPFCn6d) 
 - **P0-P2 Roles will get recruiter support** 
-- **P3 roles will need HMs to Run the process  - [Click Here](https://paper.dropbox.com/doc/P3-Process--Ac3JMy~hk_Vi7g5B7~s3GpH0Ag-7ED2mMDENAqTDCFbWFT4r)**
+- **P3 roles will need HMs to Run the process  - [Click Here](https://github.com/romangg2/P3-Role-Process/wiki/P3-Role-Process---Guidelines)**
     - HMs running a P3 role must complete Greenhouse training - Please contact Talent Ops
     - For Everyone: Useful to know how to use Greenhouse
 
@@ -70,7 +70,7 @@
 ![](https://paper-attachments.dropbox.com/s_621C6EBF756CBE3A06BFE483981EC7F6B0825EAC21DD0EB0309EF96BF78B4048_1557514847048_Screen+Shot+2019-05-10+at+11.58.29+AM.png)
 
 
-**STEP 6:**  Once the role is open, interviewing will begin. P0-P2 will get recruiter support. P3 roles will need HMs to run the process. HMs running a P3 role must complete Greenhouse training and follow the [P3 Process](https://paper.dropbox.com/doc/P3-Process--Ac3JMy~hk_Vi7g5B7~s3GpH0Ag-7ED2mMDENAqTDCFbWFT4r). 
+**STEP 6:**  Once the role is open, interviewing will begin. P0-P2 will get recruiter support. P3 roles will need HMs to run the process. HMs running a P3 role must complete Greenhouse training and follow the [P3 Process](https://github.com/romangg2/P3-Role-Process/wiki/P3-Role-Process---Guidelines). 
 
 - Useful link to get familiar with [Greenhouse](https://paper.dropbox.com/doc/Greenhouse-How-To-Guide--Acb4LKi6L5GQ~9frFzeUPbZBAg-Dp8WZmycZ0Ls4S3CRDXTE) and [GH Best Practices](https://paper.dropbox.com/doc/GH-Best-Practices--AccCVMVioS2NDK2mC0gm3czfAg-UmA0ZaffQzPsxSSPFCn6d).
 ![](https://paper-attachments.dropbox.com/s_621C6EBF756CBE3A06BFE483981EC7F6B0825EAC21DD0EB0309EF96BF78B4048_1557515187808_Screen+Shot+2019-05-10+at+12.02.35+PM.png)
