@@ -13,8 +13,8 @@
 
 **Step 3:** **Service Owner** will then either **approve or deny** your request.
 
-* - Service Owners will **verify the level and priority** of the role.
-* - Service Owner will **provide** available **Req ID** for the role if approving 
+*  Service Owners will **verify the level and priority** of the role.
+*  Service Owner will **provide** available **Req ID** for the role if approving 
 
 **Step 4:** Once Service Owner approves, the **Hiring Manager** will need **to complete** the following for Recruiting:
 
@@ -32,7 +32,7 @@
 
 **Step 6:**  Start **interviewing** 
 
-*     - We recommend looking over [GH Best Practices](https://paper.dropbox.com/doc/GH-Best-Practices--AccCVMVioS2NDK2mC0gm3czfAg-UmA0ZaffQzPsxSSPFCn6d) 
+*   We recommend looking over [GH Best Practices](https://paper.dropbox.com/doc/GH-Best-Practices--AccCVMVioS2NDK2mC0gm3czfAg-UmA0ZaffQzPsxSSPFCn6d) 
 - **P0-P2 Roles will get recruiter support** 
 - **P3 roles will need HMs to Run the process  - [Click Here](https://paper.dropbox.com/doc/P3-Process--Ac3JMy~hk_Vi7g5B7~s3GpH0Ag-7ED2mMDENAqTDCFbWFT4r)**
     - HMs running a P3 role must complete Greenhouse training - Please contact Talent Ops
@@ -40,8 +40,8 @@
 
 **Step 7:** Onsite Interviews
 
-    - Before the first onsite happens for the role. There will be a **kickoff meeting** with all the interviewers, recruiter, and HM to go over the focus areas as discussed in the [Hiring Intake](https://paper.dropbox.com/doc/Example-Hiring-Manager-Intake-Meeting--AcwUY4OWl7wz52BN6KfDfjxJAg-rgkt7JyX993HdOE8DOqLJ).
-    - After each onsite, the team will debrief within 24- 48hrs to provide feedback based on the focus area and decide if you want to hire. 
+  - Before the first onsite happens for the role. There will be a **kickoff meeting** with all the interviewers, recruiter, and HM to go over the focus areas as discussed in the [Hiring Intake](https://paper.dropbox.com/doc/Example-Hiring-Manager-Intake-Meeting--AcwUY4OWl7wz52BN6KfDfjxJAg-rgkt7JyX993HdOE8DOqLJ).
+  - After each onsite, the team will debrief within 24- 48hrs to provide feedback based on the focus area and decide if you want to hire. 
 
 **Step 8:** Role is **filled and Closed** Out
 
